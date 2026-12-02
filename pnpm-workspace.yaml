@@ -1,5 +1,9 @@
-minimumReleaseAge: 10080
-
 allowBuilds:
   esbuild: true
   sharp: true
+
+minimumReleaseAge: 10080
+
+onlyBuiltDependencies:
+  - esbuild
+  - sharp
