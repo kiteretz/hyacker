@@ -3,9 +3,9 @@
   "type": "module",
   "version": "0.0.1",
   "engines": {
-    "node": ">=24.0.0",
-    "npm": ">=9.6.5",
-    "pnpm": ">=7.1.0"
+    "node": ">=26.0.0",
+    "npm": ">=11.13.0",
+    "pnpm": ">=10.0.0"
   },
   "scripts": {
     "dev": "astro dev --open",
@@ -41,8 +41,8 @@
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "@typescript-eslint/parser": "^8.72.2",
-    "eslint": "^9.39.4",
-    "eslint-plugin-astro": "^1.7.0",
+    "eslint": "^10.12.0",
+    "eslint-plugin-astro": "^3.2.1",
     "eslint-plugin-simple-import-sort": "^14.0.0",
     "prettier": "3.10.0",
     "prettier-plugin-astro": "1.1.1",
