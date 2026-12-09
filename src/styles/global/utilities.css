@@ -88,6 +88,10 @@
 
 	@apply max-w-none;
 
+	h2, h3, h4, h5, h6 {
+		@apply font-palt;
+	}
+
 	h2 {
 		@apply border-b border-border pb-[0.25em] text-24 leading-normal lg:text-28;
 	}
