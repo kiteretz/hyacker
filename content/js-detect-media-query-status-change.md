@@ -6,6 +6,7 @@ pubDate: 2026-10-23
 author: Shogo
 tags:
   - JavaScript
+  - "Editor's Picks"
 status: publish
 ---
 
