@@ -9,6 +9,7 @@ image:
   alt:
 tags:
   - HTML
+  - "Editor's Picks"
 status: publish
 ---
 
