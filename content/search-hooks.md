@@ -4,12 +4,9 @@ description: WordPressのアクションフックやフィルターフックは�
 upDate: 2026-12-21
 pubDate: 2026-12-21
 author: Akiya
-image:
-  url: /assets/posts/card-thumbnail.svg
-  alt: 
 tags:
   - WordPress
-status: draft
+status: publish
 ---
 
 ## 回答

@@ -1,15 +1,12 @@
 ---
 title: ブロックエディタで作成したブロックパターンはどこに保存されているか？
 description: wp_blockという投稿タイプで、データベースのpostsテーブルに保存されています。メニューをカスタマイズすることで、編集も可能な一覧画面がいつでも呼び出せます。投稿タイプの登録処理をフィルターしてブロックパターンの挙動をカスタマイズすることもできます。
-upDate: 2026-09-08
-pubDate: 2026-09-08
-author: （執筆者名）
-image:
-  url: /assets/posts/card-thumbnail.svg
-  alt: 画像の説明
+upDate: 2026-12-24
+pubDate: 2026-12-24
+author: Akiya
 tags:
   - WordPress
-status: draft
+status: publish
 ---
 
 ## 回答
