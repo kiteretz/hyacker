@@ -1,8 +1,8 @@
 ---
 title: フックはどう探せばいいか？
-description: （説明文。検索・OGPに使用）
-upDate: 2026-09-02
-pubDate: 2026-09-02
+description: WordPressのアクションフックやフィルターフックは名前が分かっていれば公式リファレンスのDeveloper Resourcesで探せます。QueryMonitorなど開発用プラグインでフックを表示できるものもあります。あるいはプラグインやテーマ内部にもフックが用意されていることがあります、プラグインの開発元のサイトをみてみましょう。
+upDate: 2026-12-21
+pubDate: 2026-12-21
 author: Akiya
 image:
   url: /assets/posts/card-thumbnail.svg
